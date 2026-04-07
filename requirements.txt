@@ -1,0 +1,47 @@
+# ── Core Framework ───────────────────────────────────────
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# ── Django ORM ───────────────────────────────────────────
+django==5.1.4
+psycopg2-binary==2.9.10
+
+# ── Authentication ───────────────────────────────────────
+PyJWT==2.10.1
+cryptography==44.0.0
+bcrypt==4.2.1
+python-jose[cryptography]==3.3.0
+
+# ── Pydantic ─────────────────────────────────────────────
+pydantic==2.10.4
+pydantic-settings==2.7.1
+email-validator==2.2.0
+
+# ── Redis & Celery ───────────────────────────────────────
+redis==5.2.1
+celery[redis]==5.4.0
+celery-redbeat==2.2.0
+
+# ── AI / ML ──────────────────────────────────────────────
+openai==1.58.1
+langchain==0.3.14
+langchain-openai==0.3.0
+langchain-community==0.3.14
+pinecone-client==5.0.1
+tiktoken==0.8.0
+scikit-learn==1.6.1
+numpy==2.2.1
+
+# ── Storage & Email ──────────────────────────────────────
+boto3==1.35.92
+sendgrid==6.11.0
+
+# ── HTTP Client ──────────────────────────────────────────
+httpx==0.28.1
+aiofiles==24.1.0
+
+# ── Utilities ────────────────────────────────────────────
+python-dotenv==1.0.1
+orjson==3.10.13
+sse-starlette==2.2.1
